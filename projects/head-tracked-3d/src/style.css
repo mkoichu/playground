@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #04041a;
+  color: #dff;
+  font: 12px ui-monospace, Menlo, monospace;
+}
+
+#scene {
+  display: block;
+}
+
+#status {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  margin: 0;
+  max-width: 50ch;
+  color: #6f9;
+}
+
+#status.error {
+  color: #ff9a9a;
+  font-size: 14px;
+}
+
+#panel {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  padding: 8px 10px;
+  background: #04041acc;
+}
+
+summary {
+  color: #2fe6ff;
+  cursor: pointer;
+}
+
+label {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 6px 0;
+}
+
+input,
+button {
+  background: #16163a;
+  border: 1px solid #447;
+  color: inherit;
+  font: inherit;
+}
+
+input {
+  width: 64px;
+}
+
+#preview {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  width: 160px;
+  transform: scaleX(-1);
+}

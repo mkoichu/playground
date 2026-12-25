@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <!-- Nothing leaves this machine: this also blocks MediaPipe's usage logging. -->
+    <meta http-equiv="Content-Security-Policy" content="connect-src 'self' data: blob:" />
+    <title>Head-tracked 3D</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="scene" aria-label="3D room that follows your head position"></canvas>
+    <p id="status" role="status">Starting…</p>
+    <details id="panel" open>
+      <summary>Calibration</summary>
+      <form id="calibration"></form>
+      <button id="reset" type="button">Reset</button>
+      <button id="fullscreen" type="button">Fullscreen</button>
+    </details>
+    <video id="preview" autoplay muted playsinline aria-label="Webcam preview"></video>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
